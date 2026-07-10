@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-cinzel: "Cinzel", serif;
+  
+  --color-gold-50: #fbf8f3;
+  --color-gold-100: #f4ebd6;
+  --color-gold-200: #e7d4a9;
+  --color-gold-300: #d5b875;
+  --color-gold-400: #c59f51;
+  --color-gold-500: #ae843a;
+  --color-gold-600: #936b2f;
+  --color-gold-700: #755125;
+  --color-gold-800: #5c401f;
+  --color-gold-900: #4c341b;
+}
+
+/* Elegant scrollbar customizing */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(251, 191, 36, 0.2);
+  border-radius: 9999px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: rgba(251, 191, 36, 0.4);
+}
+
